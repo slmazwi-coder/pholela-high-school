@@ -19,41 +19,41 @@ export const Contact = () => {
             initial={{ x: -20, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
           >
-            <h2 className="text-2xl font-bold text-school-green mb-8">Get in Touch</h2>
+            <h2 className="text-2xl font-bold text-school-navy mb-8">Get in Touch</h2>
             <div className="space-y-8">
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-green-50 text-school-green rounded-xl">
+                <div className="p-3 bg-school-gold/10 text-school-navy rounded-xl">
                   <MapPin size={24} />
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900">Address</h3>
-                  <p className="text-gray-600">[SCHOOL ADDRESS]</p>
+                  <p className="text-gray-600">Bulwer, South Africa</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-green-50 text-school-green rounded-xl">
+                <div className="p-3 bg-school-gold/10 text-school-navy rounded-xl">
                   <Phone size={24} />
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900">Phone</h3>
-                  <p className="text-gray-600">[PHONE NUMBER]</p>
+                  <p className="text-gray-600">079 368 0426</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-green-50 text-school-green rounded-xl">
+                <div className="p-3 bg-school-gold/10 text-school-navy rounded-xl">
                   <Mail size={24} />
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900">Email</h3>
-                  <p className="text-gray-600">office@[school-domain].edu.za</p>
+                  <p className="text-gray-600">office@pholelahigh.edu.za</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-green-50 text-school-green rounded-xl">
+                <div className="p-3 bg-school-gold/10 text-school-navy rounded-xl">
                   <Clock size={24} />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg">Office Hours</h4>
+                  <h4 className="font-bold text-lg text-gray-900">Office Hours</h4>
                   <p className="text-gray-600">Monday - Thursday: {info.monThu}</p>
                   <p className="text-gray-600">Friday: {info.friday}</p>
                 </div>
@@ -62,16 +62,15 @@ export const Contact = () => {
 
             {/* Mock Map */}
             <div className="mt-12 rounded-3xl overflow-hidden h-[300px] border-4 border-gray-100 shadow-inner bg-gray-200 relative">
-              <div className="absolute inset-0 flex items-center justify-center text-gray-500 flex-col gap-2">
-                <MapPin size={48} className="text-school-green" />
-                <p className="font-bold">[SCHOOL CITY], [SCHOOL COUNTRY]</p>
-                <p className="text-sm">Map View Placeholder</p>
+              <div className="absolute inset-0 flex items-center justify-center text-gray-500 flex-col gap-2 bg-gray-50/50">
+                <MapPin size={48} className="text-school-navy" />
+                <p className="font-bold">Bulwer, South Africa</p>
+                <p className="text-sm">School Location Map</p>
               </div>
-              {/* In a real app, I'd use an iframe here */}
               <iframe 
                 title="School Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13568.23456789!2d28.0000!3d-31.6667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDQwJzAwLjAiUyAyOMKwMDAnMDAuMCJF!5e0!3m2!1sen!2sza!4v1234567890"
-                className="w-full h-full border-0 opacity-50"
+                className="w-full h-full border-0 opacity-40 bg-gray-100"
                 loading="lazy"
               ></iframe>
             </div>
@@ -82,13 +81,13 @@ export const Contact = () => {
             animate={{ x: 0, opacity: 1 }}
             className="bg-gray-50 p-10 rounded-3xl border border-gray-100 shadow-sm"
           >
-            <h2 className="text-2xl font-bold text-school-green mb-8">Send us a Message</h2>
+            <h2 className="text-2xl font-bold text-school-navy mb-8">Send us a Message</h2>
             <form className="space-y-6">
               <div className="space-y-2">
                 <label className="text-sm font-bold text-gray-700">Full Name</label>
                 <input 
                   type="text" 
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-green/20 outline-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none transition-all"
                   placeholder="Your name"
                 />
               </div>
@@ -96,7 +95,7 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Email Address</label>
                 <input 
                   type="email" 
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-green/20 outline-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none transition-all"
                   placeholder="Your email"
                 />
               </div>
@@ -104,7 +103,7 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Subject</label>
                 <input 
                   type="text" 
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-green/20 outline-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none transition-all"
                   placeholder="What is this regarding?"
                 />
               </div>
@@ -112,7 +111,7 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Message</label>
                 <textarea 
                   rows={4}
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-green/20 outline-none resize-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none resize-none transition-all"
                   placeholder="How can we help you?"
                 ></textarea>
               </div>

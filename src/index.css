@@ -17,8 +17,16 @@
   @apply bg-white/90 backdrop-blur-md border-b border-gray-200 sticky top-0 z-50;
 }
 
+.bg-school-navy {
+  @apply bg-school-navy text-school-gold;
+}
+
 .btn-primary {
-  @apply bg-school-navy text-white px-6 py-2 rounded-lg font-semibold hover:bg-school-gold transition-colors;
+  @apply bg-school-gold text-school-navy px-6 py-2 rounded-lg font-bold hover:bg-school-navy hover:text-school-gold border-2 border-school-gold transition-all active:scale-95;
+}
+
+.btn-secondary {
+  @apply border-2 border-school-gold text-school-gold px-6 py-2 rounded-lg font-bold hover:bg-school-gold hover:text-school-navy transition-all active:scale-95;
 }
 
 .section-title {

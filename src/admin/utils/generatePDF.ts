@@ -3,15 +3,17 @@ import type { Application } from './storage';
 
 export function generateApplicationPDF(app: Application): void {
   const doc = new jsPDF();
-  const green = [0, 100, 0];
+  const navy = [0, 33, 71];   // #002147
+  const gold = [197, 160, 34]; // #C5A022
   
   // Header
-  doc.setFillColor(green[0], green[1], green[2]);
+  doc.setFillColor(navy[0], navy[1], navy[2]);
   doc.rect(0, 0, 210, 40, 'F');
   doc.setTextColor(255, 255, 255);
   doc.setFontSize(22);
   doc.setFont('helvetica', 'bold');
-  doc.text('[SCHOOL NAME]', 105, 18, { align: 'center' });
+  doc.text('PHOLELA HIGH SCHOOL', 105, 18, { align: 'center' });
+  doc.setTextColor(gold[0], gold[1], gold[2]);
   doc.setFontSize(12);
   doc.setFont('helvetica', 'normal');
   doc.text('Student Application Form', 105, 30, { align: 'center' });
@@ -32,7 +34,7 @@ export function generateApplicationPDF(app: Application): void {
   // Student Details
   doc.setFontSize(14);
   doc.setFont('helvetica', 'bold');
-  doc.setTextColor(green[0], green[1], green[2]);
+  doc.setTextColor(navy[0], navy[1], navy[2]);
   doc.text('Student Details', 20, y);
   doc.setTextColor(0, 0, 0);
   y += 10;
@@ -48,7 +50,7 @@ export function generateApplicationPDF(app: Application): void {
   // Guardian Details
   doc.setFontSize(14);
   doc.setFont('helvetica', 'bold');
-  doc.setTextColor(green[0], green[1], green[2]);
+  doc.setTextColor(navy[0], navy[1], navy[2]);
   doc.text('Guardian Details', 20, y);
   doc.setTextColor(0, 0, 0);
   y += 10;
@@ -63,7 +65,7 @@ export function generateApplicationPDF(app: Application): void {
   // Application Status
   doc.setFontSize(14);
   doc.setFont('helvetica', 'bold');
-  doc.setTextColor(green[0], green[1], green[2]);
+  doc.setTextColor(navy[0], navy[1], navy[2]);
   doc.text('Application Status', 20, y);
   doc.setTextColor(0, 0, 0);
   y += 10;
@@ -72,11 +74,11 @@ export function generateApplicationPDF(app: Application): void {
   addField('Submitted', app.submittedDate);
 
   // Footer
-  doc.setFillColor(green[0], green[1], green[2]);
+  doc.setFillColor(navy[0], navy[1], navy[2]);
   doc.rect(0, 280, 210, 17, 'F');
-  doc.setTextColor(255, 255, 255);
+  doc.setTextColor(gold[0], gold[1], gold[2]);
   doc.setFontSize(9);
-  doc.text('"[SCHOOL MOTTO]"', 105, 290, { align: 'center' });
+  doc.text('"Empowering Future Leaders"', 105, 290, { align: 'center' });
 
   doc.save(`application_${app.firstName}_${app.lastName}.pdf`);
 }
