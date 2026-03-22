@@ -36,9 +36,9 @@ export const AdminLayout = () => {
           <div className="flex items-center justify-between h-14">
             <div className="flex items-center gap-4">
               <Link to="/admin" className="text-lg font-bold text-white flex items-center gap-2">
-                <span className="text-school-green">NHS</span> Staff Portal
+                <span className="text-school-gold font-black">PHS</span> Staff Portal
               </Link>
-              <div className="hidden lg:flex items-center gap-1.5 px-2 py-1 bg-green-500/10 border border-green-500/20 rounded-full text-[10px] font-bold text-green-400 uppercase tracking-tighter">
+              <div className="hidden lg:flex items-center gap-1.5 px-2 py-1 bg-school-gold/10 border border-school-gold/20 rounded-full text-[10px] font-bold text-school-gold uppercase tracking-tighter">
                 <ShieldCheck size={12} />
                 Anti-Malicious Defense Active
               </div>
@@ -53,7 +53,7 @@ export const AdminLayout = () => {
                     to={tab.path}
                     className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                       isActive
-                        ? 'bg-school-green text-white'
+                        ? 'bg-school-gold text-school-navy'
                         : 'text-gray-300 hover:bg-gray-700 hover:text-white'
                     }`}
                   >
@@ -82,7 +82,7 @@ export const AdminLayout = () => {
                 to={tab.path}
                 className={`flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs whitespace-nowrap font-medium ${
                   isActive
-                    ? 'bg-school-green text-white'
+                    ? 'bg-school-gold text-school-navy'
                     : 'text-gray-400 bg-gray-700'
                 }`}
               >

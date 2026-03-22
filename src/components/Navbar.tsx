@@ -23,8 +23,8 @@ export const Navbar = () => {
         <div className="flex justify-between h-20">
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-xl bg-school-navy/10 flex items-center justify-center border border-school-navy/20 shadow-lg font-bold text-school-navy text-xl">
-                P
+              <div className="h-14 w-14 rounded-xl overflow-hidden flex items-center justify-center border border-school-navy/20 shadow-lg">
+                <img src="/Logo/Badge.jpg" alt="Pholela Logo" className="w-full h-full object-cover" />
               </div>
               <div className="hidden md:block">
                 <span className="text-xl font-bold text-school-navy block leading-none">PHOLELA</span>
@@ -55,7 +55,7 @@ export const Navbar = () => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-gray-600 hover:text-school-green p-2"
+              className="text-gray-600 hover:text-school-gold p-2 transition-colors"
             >
               {isOpen ? <X size={28} /> : <Menu size={28} />}
             </button>

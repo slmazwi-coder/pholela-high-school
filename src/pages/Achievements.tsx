@@ -168,7 +168,7 @@ export const Achievements = () => {
             </div>
             <div className="relative z-10 flex flex-col md:flex-row items-center gap-10">
               <div className="w-40 h-40 bg-school-gold rounded-full flex flex-col items-center justify-center text-school-navy border-8 border-school-navy shadow-lg shrink-0">
-                <span className="text-4xl font-black">95.4%</span>
+                <span className="text-4xl font-black">[PERCENTAGE]%</span>
                 <span className="text-sm font-bold uppercase tracking-tighter italic">Pass Rate</span>
               </div>
               <div>
@@ -176,10 +176,10 @@ export const Achievements = () => {
                   <Star size={16} fill="currentColor" /> Highest Historic Achievement <Star size={16} fill="currentColor" />
                 </div>
                 <h2 className="text-3xl md:text-5xl font-black text-white mb-4">
-                  2019: A Year of Unparalleled Excellence
+                  [YEAR]: A Year of Unparalleled Excellence
                 </h2>
                 <p className="text-lg text-school-gold/90 max-w-2xl italic leading-relaxed">
-                  "In 2019, PHOLELA HIGH SCHOOL reached a historic peak, recording a monumental 95.4% pass rate. This achievement remains a testament to the dedication of our students and the excellence of our academic tradition."
+                  "In [YEAR], PHOLELA HIGH SCHOOL reached a historic peak, recording a monumental [PERCENTAGE]% pass rate. This achievement remains a testament to the dedication of our students and the excellence of our academic tradition."
                 </p>
               </div>
             </div>
