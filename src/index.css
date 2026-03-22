@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --color-school-green: #004d26;
+  --color-school-navy: #002147;
+  --color-school-gold: #C5A022;
   --color-school-white: #ffffff;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
@@ -17,11 +18,11 @@
 }
 
 .btn-primary {
-  @apply bg-school-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-900 transition-colors;
+  @apply bg-school-navy text-white px-6 py-2 rounded-lg font-semibold hover:bg-school-gold transition-colors;
 }
 
 .section-title {
-  @apply text-3xl font-bold text-school-green mb-8 text-center;
+  @apply text-3xl font-bold text-school-navy mb-8 text-center;
 }
 
 .card {

@@ -117,24 +117,17 @@ export function generateId(): string {
 const defaultNews: NewsItem[] = [
   {
     id: '1',
-    title: "2026 Admissions Open",
-    date: "March 15, 2026",
-    content: "Applications for the 2026 academic year are now officially open. Please visit the Admissions portal.",
-    image: ""
+    title: "School Job Vacancy",
+    date: "March 2026",
+    content: "We are looking for dedicated educators to join our team. Please check the notices folder for full details.",
+    image: "/Notices/Job Notice.jpg"
   },
   {
     id: '2',
-    title: "Term 1 Reports",
-    date: "March 20, 2026",
-    content: "Term 1 progress reports will be issued this Friday. Parents are encouraged to attend the briefing.",
-    image: ""
-  },
-  {
-    id: '3',
-    title: "Regional Athletics Results",
-    date: "March 10, 2026",
-    content: "Our athletics team secured 1st place in the regional championships! Congratulations to all athletes.",
-    image: ""
+    title: "January 2026 Calendar",
+    date: "January 1, 2026",
+    content: "The academic calendar for January is now available. Please review all important dates.",
+    image: "/Notices/jan calendar.jpg"
   }
 ];
 export const getNews = () => getItems<NewsItem>('admin_news').length ? getItems<NewsItem>('admin_news') : defaultNews;
@@ -148,11 +141,11 @@ export const setDocuments = (items: DocumentItem[]) => setItems('admin_documents
 export const getApplications = () => getItems<Application>('admin_applications');
 export const setApplications = (items: Application[]) => setItems('admin_applications', items);
 
-// Contact
+/// Contact
 const defaultContact: ContactInfo = {
-  address: 'Kalinyanga Admin Area, Engcobo, South Africa, 5050',
-  phone: '047 050 2369',
-  email: 'nyangahighschool@gmail.com',
+  address: 'Bulwer, South Africa',
+  phone: '079 368 0426',
+  email: 'office@pholelahigh.edu.za',
   monThu: '07:30 - 15:30',
   friday: '07:30 - 13:30',
   weekend: 'Closed',
@@ -163,15 +156,15 @@ export const setContact = (info: ContactInfo) => setObject('admin_contact', info
 // About
 const defaultAbout: AboutInfo = {
   historyParagraphs: [
-    'Founded on the principles of excellence and community service, Nyanga High School has grown from a local initiative into a regional powerhouse of academic achievement. Located in the heart of Engcobo, our school has consistently served as a beacon of hope for thousands of learners.',
-    'Our journey began with a simple mission: to provide world-class education to the youth of the Eastern Cape. Over the decades, we have expanded our facilities, refined our curriculum, and built a legacy that is reflected in our motto: "Hitch Your Wagon To The Stars."',
-    'Today, Nyanga High School is recognized as a leader in Grade 12 results, consistently producing top-tier candidates who go on to excel in universities across South Africa and beyond.',
+    'Pholela High School, located in Bulwer, is an institution dedicated to academic excellence and the holistic development of its learners. We pride ourselves on our rich history and our commitment to producing the leaders of tomorrow.',
+    'Our school has consistently demonstrated that with hard work and dedication, our students can achieve remarkable results. We focus on providing a conducive learning environment that encourages curiosity and discipline.',
+    'As a top-performing school in our circuit, we continue to set high standards for ourselves and our students, ensuring that every learner who passes through our gates is equipped for success.',
   ],
-  principalName: 'Mr S. Butshingi',
+  principalName: 'Principal Sikhakhane',
   principalTitle: 'School Principal',
   principalMessage: [
-    'Welcome to Nyanga High School. As the Principal, it is my honor to lead an institution that is so deeply committed to the success of its learners. Our vision is not just about academic results, but about producing holistic citizens who are ready to change the world.',
-    'We believe in the potential of every student. By providing a disciplined, nurturing, and intellectually stimulating environment, we ensure that our learners can truly hitch their wagons to the stars. Our consistent track record in the Matric results is a testament to the hard work of our dedicated staff and the resilience of our students.',
+    'Welcome to Pholela High School. It is with great pride that I lead this institution towards continued success. Our 2025 results are a testament to the dedication of our staff and the commitment of our learners.',
+    'We believe in nurturing the potential of every student, providing them with the tools they need to excel academically and socially. Together, we are building a brighter future for our community.',
   ],
 };
 export const getAbout = () => getObject<AboutInfo>('admin_about', defaultAbout);
@@ -179,13 +172,11 @@ export const setAbout = (info: AboutInfo) => setObject('admin_about', info);
 
 // Activities
 const defaultActivities: Activity[] = [
-  { id: '1', name: 'Soccer', category: 'Sport', description: 'The beautiful game — our teams compete passionately at district and regional tournaments.', image: '' },
-  { id: '2', name: 'Rugby', category: 'Sport', description: 'Our flagship sport with a rich history of regional dominance and provincial representation.', image: '' },
-  { id: '3', name: 'Netball', category: 'Sport', description: 'Competitive teams across all age groups with provincial accolades.', image: '' },
-  { id: '4', name: 'Athletics', category: 'Sport', description: 'Track and field excellence — developing speed, strength, and endurance across all events.', image: '' },
-  { id: '5', name: 'Spelling Bee', category: 'Academic', description: 'Sharpening language skills and vocabulary. National-level finalists multiple years running.', image: '' },
-  { id: '6', name: 'Debating', category: 'Academic', description: 'Developing critical thinkers and eloquent future leaders through competitive debate.', image: '' },
-  { id: '7', name: 'Choral Music', category: 'Culture', description: 'Award-winning choir known for excellence in regional and provincial competitions.', image: '' }
+  { id: '1', name: 'Soccer', category: 'Sport', description: 'Our soccer teams are known for their skill and competitive spirit in regional leagues.', image: '' },
+  { id: '2', name: 'Netball', category: 'Sport', description: 'A popular sport at Pholela, with teams consistently performing well in local tournaments.', image: '' },
+  { id: '3', name: 'Athletics', category: 'Sport', description: 'Developing speed and excellence on the track.', image: '' },
+  { id: '4', name: 'Cultural Dance', category: 'Culture', description: 'Celebrating our heritage through traditional Zulu dance and music.', image: '' },
+  { id: '5', name: 'Choral Music', category: 'Culture', description: 'Our choir is a source of pride, performing at various school and community events.', image: '' }
 ];
 export const getActivities = () => getItems<Activity>('admin_activities').length ? getItems<Activity>('admin_activities') : defaultActivities;
 export const setActivities = (items: Activity[]) => setItems('admin_activities', items);
@@ -196,22 +187,16 @@ export const setAchieversByYear = (year: string, items: AchieverEntry[]) => setI
 
 // Hall of Fame
 const defaultHall: HallOfFameEntry[] = [
-  { id: '1', name: 'Top Achiever 1', title: '7 Distinctions', year: '2025', desc: '', image: '/Achievements/HALL%20OF%20FAME/2025/Achievers%205.jpg' },
-  { id: '2', name: 'Top Achiever 2', title: '6 Distinctions', year: '2025', desc: '', image: '/Achievements/HALL%20OF%20FAME/2025/achievers%203.jpg' },
-  { id: '3', name: 'Top Achiever 3', title: 'Top in Math', year: '2025', desc: '', image: '/Achievements/HALL%20OF%20FAME/2025/achievers%204.jpg' },
-  { id: '4', name: 'Top Achiever 2024', title: 'Overall Best', year: '2024', desc: '', image: '/Achievements/HALL%20OF%20FAME/2024/1.jpg' },
-  { id: '5', name: 'Top Achiever 1 (2023)', title: '7 Distinctions', year: '2023', desc: '', image: '/Achievements/HALL%20OF%20FAME/2023/1.jpg' },
-  { id: '6', name: 'Top Achiever 2 (2023)', title: 'Top in Physics', year: '2023', desc: '', image: '/Achievements/HALL%20OF%20FAME/2023/2.jpg' },
-  { id: '7', name: 'Top Achiever 3 (2023)', title: 'Top in English', year: '2023', desc: '', image: '/Achievements/HALL%20OF%20FAME/2023/3.jpg' }
+  { id: '1', name: 'Top Achiever 2025', title: '7 Distinctions', year: '2025', desc: 'Overall top student at Pholela High School.', image: '' },
+  { id: '2', name: 'Science Star', title: '100% in Physics', year: '2025', desc: 'Outstanding achievement in the Sciences.', image: '' },
 ];
 export const getHallOfFame = () => getItems<HallOfFameEntry>('admin_hall_of_fame').length ? getItems<HallOfFameEntry>('admin_hall_of_fame') : defaultHall;
 export const setHallOfFame = (items: HallOfFameEntry[]) => setItems('admin_hall_of_fame', items);
 
 // Results by year
 const defaultResults: Record<string, YearResults> = {
-  "2025": { overall: 89.9, bachelor: 206, bachelorRate: 71.8, distinctions: 451, wrote: 287, subjects: [{ subject: "Accounting", rate: 90.6 }, { subject: "Mathematics", rate: 71.1 }, { subject: "Physical Sciences", rate: 82.1 }] },
-  "2024": { overall: 85.4, bachelor: 195, bachelorRate: 68.2, distinctions: 398, wrote: 286, subjects: [{ subject: "Accounting", rate: 88.5 }, { subject: "IsiXhosa HL", rate: 99.1 }] },
-  "2023": { overall: 82.1, bachelor: 178, bachelorRate: 64.5, distinctions: 345, wrote: 276, subjects: [{ subject: "Life Orientation", rate: 100 }, { subject: "Geography", rate: 93.5 }] }
+  "2025": { overall: 90.5, bachelor: 92, bachelorRate: 0, distinctions: 0, wrote: 0, subjects: [] },
+  "2024": { overall: 0, bachelor: 0, bachelorRate: 0, distinctions: 0, wrote: 0, subjects: [] },
 };
 export const getResultsByYear = (year: string) => getObject<YearResults | null>(`admin_results_${year}`, defaultResults[year] || null);
 export const setResultsByYear = (year: string, data: YearResults) => setObject(`admin_results_${year}`, data);
@@ -219,7 +204,7 @@ export const setResultsByYear = (year: string, data: YearResults) => setObject(`
 // Auth
 export const isAuthenticated = () => localStorage.getItem('admin_auth') === 'true';
 export const login = (password: string): boolean => {
-  if (password === 'nyanga2025') {
+  if (password === 'pholela2026') {
     localStorage.setItem('admin_auth', 'true');
     return true;
   }
